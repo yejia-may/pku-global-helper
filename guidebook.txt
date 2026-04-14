@@ -1,0 +1,492 @@
+=== Visa Application ===
+- Apply at the Chinese Embassy or Consulate in your home country
+- Required documents: valid passport, photocopy of admission notification letter, Visa Application Form for Foreign Students (DQ Form for X2 / JW201 Form for X1)
+
+Visa types:
+- X1 Visa: long-term study (more than 180 days)
+- X2 Visa: short-term study (no more than 180 days)
+
+Important:
+- X1 Visa is only valid for 30 days upon arrival — must apply for Residence Permit within 30 days or face heavy fine
+- Must register at university with X1/X2 visa or Residence Permit; other visa types are NOT accepted
+- Not recommended to arrive too early — cannot apply for Residence Permit before registration date
+
+=== Housing Arrangements ===
+On-campus housing is available for exchange students only.
+
+International exchange students options:
+- PKU Global Village (Zhongguanxinyuan): 5-min walk from PKU east gate. Tel: 86-10-62752288, Web: http://pkugv.pku.edu.cn
+- Guanghua (#2 Building) Hotel: 2-min walk from PKU northeast gate. Tel: 86-10-62766868
+
+Important:
+- Online applications typically open 3-4 weeks before semester starts
+- Monitor the International Students Division website for notices
+- On-campus vacancies are limited — off-campus apartments available via local rental agents
+
+Off-campus residents must:
+- Register at the local police station
+- Obtain a Temporary Residence Certificate (临时住宿登记表)
+- Ensure rental contract with landlord is legitimate
+- Note: PKU has no relationship or sponsorship with off-campus hotels and agencies
+
+=== Course Enrollment Policies ===
+PKU uses a combined online and face-to-face course selection system.
+
+Key timeline:
+- Course selection opens at end of each semester's final exam period
+- Week 0 Saturday 5:00pm to Week 1 Monday 8:00am: oversubscribed courses go through random screening
+- Week 1-2: adjustment period — drop or swap courses as needed
+- Week 2 Sunday 8:00am to Week 3 Monday 10:00am: re-election only, no dropping
+- Week 3 Monday 10:00am: course selection system closes
+
+Random screening priority formula: A = T × M × P + N
+- T: teacher acceptance (accept=100, refuse=0, no statement=1)
+- M: course category (department-recommended=100, others=1)
+- P: personal intention points (0-99, set by student; total across all pre-selected courses cannot exceed 99)
+- N: year factor (0.5 for graduating class, 0 for others)
+
+Note: Department-recommended courses do not require intention points.
+Full details: https://elective.pku.edu.cn/elective2008/edu/pku/stu/elective/controller/help/updateAgreement.do
+
+=== What to Bring ===
+- ID card
+- Application documents (originals and copies)
+- Cash (RMB)
+- Power adaptor: China voltage is 220V
+- Common medicine/drugs
+- Other frequently-used personal items
+- SIM card: Chinese phone numbers are 11 digits; can buy SIM cards at the airport upon arrival; consider activating international roaming before departure
+- Souvenirs from your home university/country: PKU organizes cultural exchange activities where you can share your culture
+
+=== Tuition, Fees, and Finances ===
+Exchange Students:
+- Tuition: waived for students nominated by Guanghua partner universities
+- Living expenses: approximately RMB 50,000 for 4 months (housing, food, inter-city transport)
+- Insurance: must be purchased independently, covering entire study period at PKU
+
+Visiting Students (华人留学生知中国学期访学项目):
+- Tuition: RMB 69,800 per PKU semester
+- Living expenses: approximately RMB 50,000 for 4 months
+- Insurance: must be purchased independently
+
+Note: Guanghua School of Management does NOT cover airfare, travel, accommodation, textbooks, or any other personal expenses.
+
+=== Setting Up a Bank Account ===
+Required documents: passport, admission notification letter, Certificate of Approval (from PKU International Students Division)
+
+Recommended bank: ICBC (on campus)
+- Debit card typically received on registration day
+- Activation takes approximately one week
+
+Recommended process:
+1. Open bank account in Beijing first
+2. Convert foreign currency to RMB
+3. Pay tuition to PKU via bank card
+
+=== Medical Insurance and Services ===
+Insurance requirement: all exchange/visiting students must be medically insured throughout study in China.
+
+Required insurance: UniChina International's Comprehensive Medical Insurance & Protection Scheme
+- Premium: RMB 400 per semester per person
+- Purchase online: www.lxbx.net (PC or mobile)
+
+Ping An Insurance hotline (24-hour): 400-810-5119 (press 1 for Chinese/English service)
+Emergency numbers: 120 or 999
+
+Recommended hospitals:
+- PKU Campus Hospital: on campus, Tel: 6275-1919
+- PKU Third Hospital: No.49 North Garden Rd., Haidian, Tel: 8226-6699
+- Haidian Hospital: No.29 Zhongguancun Rd., Haidian, Tel: 6258-3042
+- Xiyuan Hospital: No.1 Xiyuan Caochang, Haidian, Tel: 6283-5678
+- Peking Union Medical College Hospital: No.41 Damucang Hutong, Xicheng, Tel: 6915-6114
+- Beijing Hospital: No.1 Dongdandahua Rd., Dongcheng, Tel: 6528-2171
+- China-Japan Friendship Hospital: No.2 Ying Hua East Rd., Chaoyang, Tel: 8420-5288
+- Beijing Friendship Hospital: No.95 Yong An Rd., Xicheng, Tel: 6301-6616
+- Tongren Hospital: No.1 Dongjiao Minxiang, Dongcheng, Tel: 5826-6699
+
+=== About Peking University ===
+- Founded in 1898 as Imperial University of Peking — first national comprehensive university in modern China
+- Core values: science, democracy, patriotism and progress
+- Partnerships with 134+ world-renowned institutions in 50+ countries and regions
+- Has hosted 60+ state heads, 50+ Nobel Laureates, and presidents of prestigious institutions
+- One of China's leading institutions for teaching and research
+
+=== Class Timetable ===
+PKU class schedule (all departments):
+- Period 1:  08:00 – 08:50
+- Period 2:  09:00 – 09:50
+- Period 3:  10:10 – 11:00
+- Period 4:  11:10 – 12:00
+- Period 5:  13:00 – 13:50
+- Period 6:  14:00 – 14:50
+- Period 7:  15:10 – 16:00
+- Period 8:  16:10 – 17:00
+- Period 9:  17:10 – 18:00
+- Period 10: 18:40 – 19:30
+- Period 11: 19:40 – 20:30
+- Period 12: 20:40 – 21:30
+
+=== Examinations ===
+- Courses typically include mid-term and final exams (some may include quizzes)
+- Mid-term exams: usually in-class tests or reports
+- Final exam week: typically two weeks long; exam time shown in course selection results page
+- If final exam time not specified, consult the professor directly
+
+Important rules:
+- Exam time conflicts: contact the educational administration office of the relevant department immediately
+- Sudden illness/emergency before exam: exam may be postponed, but "postponed examination" will appear on transcript
+- Exchange and visiting students are NOT allowed to postpone examinations
+
+=== Assessments & GPA Ranking ===
+To check your GPA ranking on Guanghua's OA system:
+1. Navigate to: http://crm.gsm.pku.edu.cn/psc/CRMPRD/EMPLOYEE/CRM/s/WEBLIB_STU_LOG.TZ_STU_LOGIN.FieldFormula.IScript_Login
+2. Enter your username and password, click "登录" (login)
+   - First-time login: username = student ID number (e.g., 200011111)
+   - Initial password = birth date (e.g., 20010101) or 00000000
+   - You may change your password afterwards
+3. After logging in, navigate to "常用功能" (Regular Functions) and click it
+4. Choose the last tab "成绩查询" (GPA Inquiry) to view:
+   - 年级排名 (class ranking)
+   - 专业排名/等级 (major ranking)
+   - 综合GPA (comprehensive GPA)
+   - 核心课GPA (course GPA)
+   - 素质综合评测排名 (ranking of comprehensive quality evaluation)
+
+=== Academic Resources — Booking a Study Room ===
+Book a study room on campus via WeChat Mini Program "Beidakongjian" (北大空间):
+
+1. Search "Beidakongjian" (北大空间) in WeChat → select Mini Program (小程序)
+2. Click "我的" (bottom right) → add personal info:
+   - Name, student ID, school/department, contact number, PKU email → click 【保存】to save
+3. Click "首页" → click 【申请】(Apply) → read info → click 【确认】to confirm
+
+=== Rules for Graduate Examinations ===
+1. Arrive at least 5 minutes before exam start; place student ID on desk. Late by 15+ minutes = absent. May leave 30 minutes after start.
+2. Closed book: no textbooks, newspapers, phones, pagers, or electronic devices with storage/internet functions (unless professor-designated).
+3. Write answers with blue or black pen on provided answer sheet only. Draft paper answers are invalid.
+4. Do not ask invigilator about exam content. Raise hand only for misprinted or blurry papers.
+5. Turn off all mobile phones and electronic devices upon entering. Answering devices during exam = cheating.
+6. No smoking, whispering, peeking, copying, or assisting others. No transferring answer sheets. Do not linger near exam room after submission.
+7. Cheating or rule violations → punished per PKU Graduate Student Status Management rules.
+8. Stop immediately when time is called. Remain seated until invigilator collects all papers. Do not take any papers out of the room.
+
+=== Academic Year ===
+PKU has two semesters per academic year:
+- Fall semester: September to January (new academic year begins)
+- Spring semester: late February to late June
+- Summer break: approximately 2 months (summer school courses available)
+- Winter break: approximately 4 weeks, connected with Spring Festival
+
+Note: Registration dates vary each year due to the non-fixed date of Spring Festival. Check PKU's academic calendar regularly for exact dates.
+
+=== Campus Card ===
+Uses: borrow library books, buy food/drinks at cafeterias, on-campus supermarket purchases, online payments, attendance tracking.
+
+Consumption password: last 6 digits of passport/ID number
+- If last 6 digits contain a letter → password is 888888
+- If last digit is a letter → use the 6 digits before it
+- Change password at Campus Card POS machine or Campus Card Center
+
+Library access:
+- Swipe campus card at turnstile to enter
+- Visiting students: activate card at Library's Card Office on first visit
+- Borrow/return books: hand card to staff or place on reader machine
+
+Online top-up: use Alipay app, add bank card and student card
+
+Cafeteria payments:
+- Transaction limit: RMB 30 per transaction; password required if exceeded
+- Successful payment: one beep + balance shown on screen
+- Continuous beeps = unsuccessful (check balance, damage, or suspension)
+
+Internet account:
+- Username: student ID number
+- Login password: date of birth (yyyymmdd)
+- Pay internet fees at: https://its.pku.edu.cn/ → click "网费充值"
+
+Lost card: lock immediately at transfer machine or Campus Card Center
+Found card: unlock at Campus Card Center with Certificate of Enrollment
+Replacement: free within 3 months if no visible damage; RMB 40 if lost or damaged
+
+Campus Card Center:
+- Address: B1-117, New Sun Student Center (新太阳学生中心)
+- Tel: 62767858
+- Web: http://card.pku.edu.cn
+
+=== Campus Facilities ===
+
+-- Cafeterias --
+- 学一 (Xue Yi): south of campus
+- 学五 (Xue Wu): near Xue Yi, famous for fried chicken leg
+- 家园 (Jia Yuan): near Xue Wu, newest canteen
+- 艺园 (Yi Yuan): late-night barbeque on 2nd floor
+- 农园 (Nong Yuan): closest to most classrooms
+- 佟园 (Tong Yuan): halal cafeteria
+- 燕南 (Yan Nan): most crowded at noon
+- 勺园 (Shao Yuan): southwest of campus
+- 松林 (Song Lin): traditional Chinese baozi and porridge
+- 畅春园 (Chang Chun Yuan): faces west gate
+- PKU Café: near Xue Wu, coffee and quick meals
+- 小白房 (Xiao Bai Fang): food stands with takeaway
+
+Open most hours: 学五, 学一, 松林, 家园 F3, 佟园 (halal)
+Accept cash: 畅春园 F3, 农园 F3, 艺园 F2, 勺园 western food, 学五 F2, 泊星地, 最美时光
+
+-- Gyms --
+- May Fourth Stadium: SE corner (jogging, basketball, badminton, football)
+- Khoo Teck Puat Gymnasium: east side near May Fourth Stadium (swimming, badminton, basketball)
+- Gymnasium No.1: east of Wei Ming Lake (rock climbing, football)
+- Gymnasium No.2: south of Jing Yuan (tennis, basketball)
+- Kang Mei Le Recreation Center: B1, Computer Service Center
+- Kang Le Recreation Center: B1, Building 4, Zhongguanyuan Global Village
+
+-- Cafés --
+- Guanghua Cafe: inside Guanghua Building
+- Paradise Coffee (泊星地): near Yan Nan cafeteria
+- 最美时光: near Xue Wu cafeteria
+- Mellower Coffee (麦隆): inside No.2 Teaching Building
+- Luckin Coffee (瑞幸): near Wenshi Building
+- 3W Cafe: near Law Building
+- Starbucks: outside southwest gate, across the street
+
+-- Convenience Stores --
+- Wumei + bubble tea: basement of No.45 Building
+- Family Mart + Guoan: basement of No.29 Building
+- Uncle Mai's: inside teaching buildings
+- Vending machines: WeChat Pay or Alipay
+- Carrefour: off campus to the south
+
+-- Bookstores --
+- Basement of No.45 Building
+- Basement of New Sun Student Center (新太阳学生中心)
+
+-- Printing Services --
+- Basement of No.45 Building
+- Basement of No.29 Building
+- Guanghua Library 3rd floor (ask front desk to set up printing account)
+
+-- Mailing Services --
+- Post office: on campus next to ICBC bank
+- Express delivery: Jinlinbao (近邻宝) near PKU South Gate; set delivery address to Jinlinbao for pickup code
+- Global Village mailroom: sends notification letter upon mail arrival; present photo ID (campus card or passport) to collect
+
+-- Other --
+- Photography shops: New Sun Student Center B2
+- Laundry (fee required): No.41 Building, basement of No.29, floor 1 of No.35
+- China Mobile: B1 of 45A Dormitory
+- China Unicom: near East Side Gate
+- PKU Hall theater: center of Yan Garden, 2167 seats; exchange students get discounted tickets with PKU ID
+  Web: http://www.pku-hall.com | WeChat: Beijingdaxuebaizhounianjinianjiangtang
+
+=== Peking University Library ===
+- One of the largest university libraries in Asia; 8 million+ books
+- Entry: swipe campus card (campus card = library card)
+- Loan period: 1 month; renew in person or online
+- Late returns: penalized per library rules
+
+Online library system: http://www.lib.pku.edu.cn
+- Username: student ID number
+- Initial password: date of birth (yyyymmdd)
+- Functions: reserve books, renew books, check book status
+
+Library Card Office:
+- Tel: 62754246
+- Web: http://www.lib.pku.edu.cn
+
+=== Clubs and Organizations ===
+PKU has 100+ student associations; new member recruitment in March and September.
+
+Club Fest (百团大战):
+- Time: end of September
+- Location: near PKU Hall and New Sun Student Center
+
+Notable clubs:
+- 山鹰社 (Shan Ying Rock Climbing)
+- 风雷街舞社 (FL Dance Crew)
+- 阿卡贝拉社 (Acapella Club)
+- 吉他协会 (Guitar Club)
+
+Starting a new club: submit written application to International Students Division for approval. Must comply with Chinese laws and PKU regulations.
+
+GISA (Guanghua International Students Association):
+- Founded 2006, run by Guanghua undergraduate students
+- Provides activities and information to help international students settle in
+- Under guidance of Guanghua Office of International Relations
+
+=== Health and Safety ===
+
+-- Psychological Counseling --
+PKU Psychological Health and Counseling Center offers help with:
+study difficulties, emotional distress, interpersonal problems, mood swings, internet addiction, procrastination, and other psychological issues.
+- Reservation: http://pku.psy-cloud.net/
+- Tel: 62760852
+- Address: 4th Floor, New Sun Student Center
+- Website: http://counseling.pku.edu.cn/
+
+-- Personal Safety --
+- Do not carry passport or large sums of cash off campus; Student ID + passport photocopy is sufficient
+- Beware of phone and internet fraud; never transfer money to unknown accounts
+- Beijing is relatively safe; PKU is secure and well-guarded
+
+Emergency numbers:
+- Police / Theft: 110
+- Fire: 119
+- Traffic accident: 122
+- Medical emergency: 120 or 999
+- PKU Emergency Hotline: 6275-1331
+
+=== Campus Internet ===
+Account setup:
+- Username: student ID number
+- Initial password: 8-digit date of birth (e.g., 19980101)
+- Activate at: https://its.pku.edu.cn → follow instructions
+- Link your phone number to reset password if forgotten
+
+Usage: up to 4 simultaneous IP gateway connections; RMB 10/month
+
+Payment methods:
+1. Online: log in to its.pku.edu.cn → click "Online Payment" (Alipay or 20+ banks supported)
+2. WeChat: follow "Peking University Information Portal" official account → "Office Hall" → "Internet fee recharge"
+
+Visitor login: use mobile phone number + SMS verification code (no account needed)
+
+=== PKU Email ===
+Every student gets a PKU email: [student ID]@stu.pku.edu.cn
+- Storage: 10GB while enrolled; 500MB after graduation
+- Important school/department notices are sent to this mailbox
+
+Setup steps (after activating campus network at its.pku.edu.cn):
+1. Select "Mail Settings"
+2. Set up email address in format: xxx@stu.pku.edu.cn (xxx is chosen by user)
+3. Both xxx@stu.pku.edu.cn and [student ID]@stu.pku.edu.cn refer to the same mailbox
+4. Press "Save"
+
+=== PKU Info Portal ===
+The PKU Info Portal (portal.pku.edu.cn) provides e-services, bulletins, and other information services.
+
+Access methods:
+1. Web: log in at portal.pku.edu.cn → upper left corner login → enter "e-Service (办事大厅)"
+2. WeChat: follow official account "北京大学信息门户" (ID: bdxxfw) → follow prompts for services
+
+=== Campus Map ===
+For a map of the PKU campus, refer to the full guide link below.
+
+=== Departmental Educational Administration Offices ===
+
+Science:
+- School of Mathematical Sciences: 理科一号楼, Tel: 6276 3111
+- School of Physics: 物理楼, Tel: 6275 7393
+- College of Chemistry and Molecular Engineering: 化学楼, Tel: 6275 1711
+- School of Life Sciences: 生命科学大楼, Tel: 6275 1854
+- School of Earth and Space Sciences: 理科三号楼, Tel: 6275 1527
+- College of Urban and Environmental Sciences: 英杰交流中心 (Admin) / 理科三号楼 (Faculty), Tel: 6275 1173
+- School of Psychological and Cognitive Sciences: 王克桢楼, Tel: 6275 4723
+
+Information and Engineering:
+- School of Electronic Engineering and Computer Science: 理科二号楼, Tel: 6275 6479 / 6275 5414
+- College of Engineering: 工学楼, Tel: 6275 7386
+- College of Environmental Sciences and Engineering: 老地学楼, Tel: 6276 5134
+
+Culture and Humanity:
+- Department of Chinese Language and Literature: 人文学苑, Tel: 6275 1602
+- Department of History: 人文学苑, Tel: 6275 7444
+- Department of Philosophy and Religious Studies: 人文学苑, Tel: 6275 5347
+- School of Archaeology and Museology: 文博楼, Tel: 6276 5797
+- School of Foreign Language Studies: 民主楼, Tel: 6276 5012
+- School of Arts: 逸夫一楼 (法学楼), Tel: 6275 5949
+
+Social Science:
+- School of International Studies: 国际关系大楼, Tel: 6275 6991
+- School of Economics: 经济学院大楼, Tel: 6275 1465
+- Guanghua School of Management: 光华楼, Tel: 6275 9113
+- Law School: 陈明楼, Tel: 6276 5129
+- Department of Information Management: 对外汉语楼, Tel: 6725 1682
+- Department of Sociology: 理科五号楼, Tel: 6275 2840
+- School of Government: 廉凯原楼, Tel: 6275 1643
+- School of Journalism & Communication: 新闻与传播学院楼, Tel: 6275 9337
+
+Interdiscipline:
+- Yuanpei College: 俄文楼, Tel: 6276 7069
+
+=== Student Testimonials ===
+Past exchange students share their experiences at Guanghua School of Management:
+
+"The professors were enthusiastic, and the friends I met were kind and down-to-earth.
+I felt extremely lucky to stay on PKU's beautiful campus for 4 months."
+— Zijian Gao, Duke University (2024)
+
+"My experience reaffirmed the importance of appreciating individuals I met and challenges
+I encountered. I am grateful for the opportunity to be friends with self-motivated,
+independent, and open-minded people."
+— Ajin Liu, University of Southern California (2022)
+
+"Definitely recommend attending BaiTuanDaZhan (Club Fest) to get to know how PKU
+students live. Don't worry that one semester is too short — just join!"
+— Ruxin Liu, Emory University (2022)
+
+"Being in a community with the most prestigious faculty and talented peers drives me
+to pursue more ambitious goals."
+— Yufei Zhang, NYU Stern (2021)
+
+=== About Beijing ===
+- History: 2,900+ years
+- Role: China's political, cultural, and educational center
+- A rapidly developing metropolis with strong international exchange
+
+=== Chinese Culture and Customs ===
+Major Chinese festivals (dates based on lunar calendar):
+
+- 春节 (Chūn Jié) Chinese New Year: 1st day of 1st month
+  Traditions: make dumplings, visit family, wear red for good luck, watch fireworks
+
+- 元宵节 (Yuán Xiāo Jié) Lantern Festival: 15th day of 1st month
+  Traditions: eat tangyuan, watch lion dances, make and light lanterns
+
+- 清明节 (Qīng Míng Jié) Tomb Sweeping Day: 15th day after Spring Equinox
+  Traditions: sweep graves for ancestors, offer food/drink, burn incense and ghost money
+
+- 端午节 (Duān Wǔ Jié) Dragon Boat Festival: 5th day of 5th month
+  Traditions: eat zongzi, watch dragon boat races, wear perfume pouches
+
+- 中秋节 (Zhōng Qiū Jié) Mid-Autumn Festival: 15th day of 8th month
+  Traditions: eat mooncake, make lanterns and send them to the sky, visit family
+
+- 国庆节 (Guó Qìng Jié) National Day: October 1st (Gregorian calendar)
+  Traditions: firework show, civil-military parade, flag-raising ceremony
+
+=== Public Transportation ===
+
+Airports:
+- Beijing Capital International Airport: northeast of Beijing, 26.4km from PKU
+- Beijing Daxing International Airport: south of Beijing, 54.9km from PKU
+
+Taxi:
+- Not allowed to enter campus
+- Fare: RMB 2.3/km
+- Keep receipt in case of issues
+- Mobile app: Didi (滴滴) available for booking
+
+Railway Stations:
+- Beijing West Railway Station
+- Beijing Railway Station
+- Beijing South Railway Station
+- Beijing North Railway Station (Xizhimen)
+
+Shared Bikes:
+- Link bank account to WeChat Wallet or Alipay first
+- Scan QR code on bike to unlock
+- Keep app running during ride (tracks distance and time)
+- To end: park near other bikes, lock the back lock, pay via app
+
+=== Places of Interest in Beijing ===
+Recommended attractions to visit in Beijing:
+- The Palace Museum and the Forbidden City
+- The Great Wall of China
+- Tian'anmen Square
+- Beihai Park
+- The Temple of Heaven
+- The Summer Palace
+- Beijing National Stadium
+- 798 Art Zone
+
+Note: Beijing has countless other interesting places to explore — search online for more recommendations!
